@@ -1,28 +1,26 @@
 # Última actualización · Snapshot del pipeline
 
-Fecha del snapshot: **2026-11-20** · 126 deals
+Fecha del snapshot: **2026-11-30** · 129 deals
 
 ## Resumen
 
-- Pipe activo: 58 deals · $1.80M
+- Pipe activo: 61 deals · $1.77M
 - Won: 38 deals · $3.92M · Lost: 30 deals · $3.37M
 - Conversion rate: 55.9% por conteo · 53.7% por valor
 
-## Diferencias vs. snapshot anterior (2026-11-17)
+## Diferencias vs. snapshot anterior (2026-11-20)
 
-- Pipe activo: 54 → 58 deals · $1.80M → $1.80M
-- Deals nuevos: 7 · cambiaron de etapa: 3 · desaparecidos: 1 · cambio de monto: 0
-  - NUEVO · Empresa nueva · [Estrategia Digital MX] John . · 1. Lead · $0
-  - NUEVO · Procsa · Procsa | Idílica Centro y Tlalpan (vía Daniel Méndez) · 2. Proposal · $0
-  - NUEVO · Premier Alimentos · Premier Alimentos | Plataforma de Cursos · 1. Lead · $0
-  - NUEVO · Soda Capital · Soda Capital | Reajuste de fee · 2. Proposal · $0
-  - NUEVO · Empresas Públicas de Medellín · Implementación Strapi | Somos Grupo EPM · 3. In Progress · $0
-  - NUEVO · VEXA · VEXA | Diseño y Desarrollo de Sitio Web · 3. In Progress · $0
-  - NUEVO · — · Frida Sofia Nieto | Rediseño de sitio corporativo · 1. Lead · $0
-  - GANADO · celoriolaw.com · Celorio Law | Rediseño y reconstrucción de celoriolaw.com: 4. Due Diligence → 5. Won 🎉 · $0
-  - avanza · Normas · Normas | Sitio + Google Search Ads + blog + actualización de seguridad: 2. Proposal → 3. In Progress · $0
-  - GANADO · Trajes internacionales · Trajes Internacionales | Reactivación estrategia digital (captación de candidatos FB): 4. Due Diligence → 5. Won 🎉 · $0
-  - DESAPARECIDO · — · Ariana Holguín | Marketing B2B (Perú) (estaba en 1. Lead, $0) — ¿eliminado o archivado en Attio?
+- Pipe activo: 58 → 61 deals · $1.80M → $1.77M
+- Deals nuevos: 5 · cambiaron de etapa: 1 · desaparecidos: 2 · cambio de monto: 1
+  - NUEVO · SHQ · SHQ | Diseño y desarrollo de sitio e-commerce · 2. Proposal · $0
+  - NUEVO · issirmax · ISSIRMAX | Diseño UX/UI de sitio web · 2. Proposal · $0
+  - NUEVO · Beauty Creations · Beauty Creations | Campaña de lanzamiento US · 1. Lead · $0
+  - NUEVO · Mejores Desarrollos México · Mejores Desarrollos México | Contrato de servicios · 4. Due Diligence · $0
+  - NUEVO · Pioneer Electronics De Mexico · Pioneer | Contrato de servicios 2026 · 4. Due Diligence · $0
+  - avanza · Estado Brands · Estado Natural | 2027: 1. Lead → 4. Due Diligence · $118K
+  - DESAPARECIDO · Culto Apparel · Rediseño de Tienda en Línea (estaba en 3. In Progress, $147K) — ¿eliminado o archivado en Attio?
+  - DESAPARECIDO · Blueground México · Blueground México | Agencia creativa y de marketing digital (estaba en 1. Lead, $0) — ¿eliminado o archivado en Attio?
+  - monto · Estado Brands · Estado Natural | 2027: $0 → $118K
 
 ## Avisos
 
@@ -30,11 +28,11 @@ Fecha del snapshot: **2026-11-20** · 126 deals
 - **INFO** · deal #21 'Diseño y Desarrollo de Sitio Web': sin empresa asociada.
 - **INFO** · deal #26 'Estrategia de Contenidos Rumbo al Mundial 2026': sin empresa asociada.
 - **INFO** · deal #48 'App de Matchmaking para Doctores': sin empresa asociada.
-- **INFO** · deal #75 'Branding y Naming para Nueva Marca Fintech': sin empresa asociada.
-- **INFO** · deal #77 'Naming y Branding para Marca de pouches de energía': sin empresa asociada.
-- **INFO** · deal #93 'Juan Sebastián Guarín Pinzón | Marketing sector salud': sin empresa asociada.
-- **INFO** · deal #95 'Denis Flores | Parrillas de contenido para redes': sin empresa asociada.
-- **INFO** · deal #96 'Abraham Stalin Aguilar Valencia | Agencia de marketing B2B': sin empresa asociada.
-- **INFO** · deal #98 'Jesus Rosas | Proyecto web/tecnológico desde cero': sin empresa asociada.
-- **INFO** · deal #126 'Frida Sofia Nieto | Rediseño de sitio corporativo': sin empresa asociada.
-- **INFO** · 44 deal(s) activo(s) sin monto en Attio.
+- **INFO** · deal #74 'Branding y Naming para Nueva Marca Fintech': sin empresa asociada.
+- **INFO** · deal #76 'Naming y Branding para Marca de pouches de energía': sin empresa asociada.
+- **INFO** · deal #92 'Juan Sebastián Guarín Pinzón | Marketing sector salud': sin empresa asociada.
+- **INFO** · deal #94 'Denis Flores | Parrillas de contenido para redes': sin empresa asociada.
+- **INFO** · deal #95 'Abraham Stalin Aguilar Valencia | Agencia de marketing B2B': sin empresa asociada.
+- **INFO** · deal #97 'Jesus Rosas | Proyecto web/tecnológico desde cero': sin empresa asociada.
+- **INFO** · deal #124 'Frida Sofia Nieto | Rediseño de sitio corporativo': sin empresa asociada.
+- **INFO** · 47 deal(s) activo(s) sin monto en Attio.
